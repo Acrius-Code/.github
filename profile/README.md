@@ -1,8 +1,8 @@
 <p align="center">
 <a href="https://www.acrius.fr">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg">
-  <img src="assets/banniere-clair.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg?v=2">
+  <img src="assets/banniere-clair.svg?v=2" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%">
 </picture>
 </a>
 </p>
@@ -19,8 +19,8 @@
 Sur ce compte GitHub, nous publions les outils que nous construisons pour nos missions. Vous pouvez les utiliser, les étudier et les améliorer.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/chiffres-sombre.svg">
-  <img src="assets/chiffres-clair.svg" alt="20 ans d'architecture SI, 128 règles SQL sourcées, 498 courtiers en données, 32 cibles ONR priorisées, 18 fiches d'architecture" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chiffres-sombre.svg?v=2">
+  <img src="assets/chiffres-clair.svg?v=2" alt="20 ans d'architecture SI, 128 règles SQL sourcées, 498 courtiers en données, 32 cibles ONR priorisées, 18 fiches d'architecture" width="100%">
 </picture>
 
 ## Nos métiers
@@ -64,8 +64,8 @@ Guillaume Gallon, fondateur d'ACRIUS, a créé ces deux projets pour l'Institut 
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/GPC-ONR"><img src="assets/carte-gpc-onr.svg" alt="GPC-ONR : grille de priorisation des 32 cibles des Objectifs du Numérique Responsable. Licences EUPL-1.2 et CC BY 4.0." width="100%"></a></td>
-<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/BP-AIR"><img src="assets/carte-bp-air.svg" alt="BP-AIR : 18 fiches de bonnes pratiques pour des architectures informatiques responsables. Licence CC BY-SA 4.0." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/GPC-ONR"><img src="assets/carte-gpc-onr.svg?v=2" alt="GPC-ONR : grille de priorisation des 32 cibles des Objectifs du Numérique Responsable. Licences EUPL-1.2 et CC BY 4.0." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/BP-AIR"><img src="assets/carte-bp-air.svg?v=2" alt="BP-AIR : 18 fiches de bonnes pratiques pour des architectures informatiques responsables. Licence CC BY-SA 4.0." width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">
@@ -88,12 +88,12 @@ Les fiches du groupe Architecture responsable de l'INR, que Guillaume Gallon pil
 ## Projets open source
 
 <p>
-<a href="https://github.com/gridboy/green-sql"><img src="assets/carte-green-sql.svg" alt="green-sql : audite SQL, PL/SQL, index et schémas avec 128 règles et corrige sans changer le résultat. Licence CeCILL-2.1." width="49%"></a>
-<a href="https://github.com/Institut-du-Numerique-Responsable/green-claude"><img src="assets/carte-green-skills.svg" alt="green-claude, green-codex et green-vibe : écoconception pour Claude Code, Codex et Mistral Vibe. Licences Apache-2.0 et CC BY 4.0." width="49%"></a>
+<a href="https://github.com/gridboy/green-sql"><img src="assets/carte-green-sql.svg?v=2" alt="green-sql : audite SQL, PL/SQL, index et schémas avec 128 règles et corrige sans changer le résultat. Licence CeCILL-2.1." width="49%"></a>
+<a href="https://github.com/Institut-du-Numerique-Responsable/green-claude"><img src="assets/carte-green-skills.svg?v=2" alt="green-claude, green-codex et green-vibe : écoconception pour Claude Code, Codex et Mistral Vibe. Licences Apache-2.0 et CC BY 4.0." width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/gridboy/libroubli"><img src="assets/carte-libroubli.svg" alt="libroubli : fait effacer vos données chez 498 courtiers en données, au nom du RGPD et du CCPA. Licence EUPL-1.2." width="49%"></a>
-<a href="https://github.com/gridboy/ModernCMMS"><img src="assets/carte-moderncmms.svg" alt="ModernCMMS : GMAO auto-hébergée, bons de travail saisis sans réseau. Licence AGPL-3.0." width="49%"></a>
+<a href="https://github.com/gridboy/libroubli"><img src="assets/carte-libroubli.svg?v=2" alt="libroubli : fait effacer vos données chez 498 courtiers en données, au nom du RGPD et du CCPA. Licence EUPL-1.2." width="49%"></a>
+<a href="https://github.com/gridboy/ModernCMMS"><img src="assets/carte-moderncmms.svg?v=2" alt="ModernCMMS : GMAO auto-hébergée, bons de travail saisis sans réseau. Licence AGPL-3.0." width="49%"></a>
 </p>
 
 Les trois assistants : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe). Libroubli a son [site de présentation](https://gridboy.github.io/libroubli/). ModernCMMS dérive d'[Atlas CMMS](https://github.com/grashjs/cmms).
