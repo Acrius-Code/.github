@@ -96,7 +96,7 @@ def carte(domaine: str, nom: str, description: list[str], chiffre: str, legende:
 
 def main() -> None:
     for theme in THEMES:
-        (ICI / f"banniere-{theme}.svg").write_text(banniere(theme), encoding="utf-8")
+        (ICI / f"entete-{theme}.svg").write_text(banniere(theme), encoding="utf-8")
     for fichier, *champs in CARTES:
         (ICI / f"carte-{fichier}.svg").write_text(carte(*champs), encoding="utf-8")
 
