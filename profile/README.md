@@ -87,16 +87,14 @@ Les fiches du groupe Architecture responsable de l'INR, que Guillaume Gallon pil
 
 ## Projets open source
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/gridboy/green-sql"><img src="assets/carte-green-sql.svg" alt="green-sql : audite SQL, PL/SQL, index et schémas avec 128 règles et corrige sans changer le résultat. Licence CeCILL-2.1." width="100%"></a></td>
-<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/green-claude"><img src="assets/carte-green-skills.svg" alt="green-claude, green-codex et green-vibe : écoconception pour Claude Code, Codex et Mistral Vibe. Licences Apache-2.0 et CC BY 4.0." width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/gridboy/libroubli"><img src="assets/carte-libroubli.svg" alt="libroubli : fait effacer vos données chez 498 courtiers en données, au nom du RGPD et du CCPA. Licence EUPL-1.2." width="100%"></a></td>
-<td width="50%"><a href="https://github.com/gridboy/ModernCMMS"><img src="assets/carte-moderncmms.svg" alt="ModernCMMS : GMAO auto-hébergée, bons de travail saisis sans réseau. Licence AGPL-3.0." width="100%"></a></td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/gridboy/green-sql"><img src="assets/carte-green-sql.svg" alt="green-sql : audite SQL, PL/SQL, index et schémas avec 128 règles et corrige sans changer le résultat. Licence CeCILL-2.1." width="49%"></a>
+<a href="https://github.com/Institut-du-Numerique-Responsable/green-claude"><img src="assets/carte-green-skills.svg" alt="green-claude, green-codex et green-vibe : écoconception pour Claude Code, Codex et Mistral Vibe. Licences Apache-2.0 et CC BY 4.0." width="49%"></a>
+</p>
+<p>
+<a href="https://github.com/gridboy/libroubli"><img src="assets/carte-libroubli.svg" alt="libroubli : fait effacer vos données chez 498 courtiers en données, au nom du RGPD et du CCPA. Licence EUPL-1.2." width="49%"></a>
+<a href="https://github.com/gridboy/ModernCMMS"><img src="assets/carte-moderncmms.svg" alt="ModernCMMS : GMAO auto-hébergée, bons de travail saisis sans réseau. Licence AGPL-3.0." width="49%"></a>
+</p>
 
 Les trois assistants : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe). Libroubli a son [site de présentation](https://gridboy.github.io/libroubli/). ModernCMMS dérive d'[Atlas CMMS](https://github.com/grashjs/cmms).
 

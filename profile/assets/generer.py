@@ -24,28 +24,26 @@ def banniere(theme: str) -> str:
     c = THEMES[theme]
     metiers = ["Schéma directeur SI", "Empreinte carbone du SI", "Audit et Label NR"]
     lignes = "".join(
-        f'<text x="950" y="{104 + 40 * i}" class="m" style="animation-delay:{0.9 + 0.15 * i:.2f}s">{escape(m)}</text>'
+        f'<text x="950" y="{104 + 40 * i}" class="m">{escape(m)}</text>'
         for i, m in enumerate(metiers))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t">
 <title id="t">ACRIUS : architecture SI et numérique responsable, depuis Nice</title>
 <defs>{DEGRADE}<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="{c['point']}"/></pattern></defs>
 <style>
-.l{{stroke-dasharray:360;animation:trace 1.1s cubic-bezier(.6,0,.2,1) .2s backwards}}
-.m{{animation:apparait .6s ease-out backwards}}
-@keyframes trace{{from{{stroke-dashoffset:360}}to{{stroke-dashoffset:0}}}}
-@keyframes apparait{{from{{opacity:0}}to{{opacity:1}}}}
-@media (prefers-reduced-motion:reduce){{.l,.m{{animation:none}}}}
+.s{{transform-origin:270px 0;animation:trait 1s cubic-bezier(.6,0,.2,1) .3s backwards}}
+@keyframes trait{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
+@media (prefers-reduced-motion:reduce){{.s{{animation:none}}}}
 text{{font-family:{TITRE}}}
 .m{{font-size:21px;fill:{c['doux']}}}
 </style>
 <rect width="1280" height="320" fill="{c['fond']}"/>
 <rect x="900" width="380" height="320" fill="url(#p)"/>
-<path class="l" d="M120 236 172 84l52 152" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 236 172 84l52 152" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="268" y="160" fill="{c['texte']}" font-size="72" font-weight="600" letter-spacing="10">ACRIUS</text>
 <text x="270" y="212" fill="{c['doux']}" font-size="22">Architecture SI et numérique responsable, depuis Nice</text>
-<rect x="270" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
+<rect class="s" x="270" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
 {lignes}
-<text x="950" y="224" class="m" style="animation-delay:1.35s;fill:{c['vert']}">Outils open source</text>
+<text x="950" y="224" class="m" style="fill:{c['vert']}">Outils open source</text>
 </svg>
 """
 
@@ -104,22 +102,22 @@ CARTES = [
 def carte(domaine: str, nom: str, description: list[str], chiffre: str, legende: str, licence: str) -> str:
     gros = "" if not chiffre else (
         f'<text x="572" y="96" text-anchor="end" font-family="{TITRE}" font-size="56" font-weight="600" fill="url(#g)">{escape(chiffre)}</text>'
-        f'<text x="572" y="122" text-anchor="end" font-family="{TEXTE}" font-size="14" fill="#94a3b8">{escape(legende)}</text>')
+        f'<text x="572" y="122" text-anchor="end" font-family="{TEXTE}" font-size="16" fill="#94a3b8">{escape(legende)}</text>')
     lignes = "".join(
-        f'<text x="28" y="{120 + 22 * i}" font-family="{TEXTE}" font-size="15" fill="#cbd5e1">{escape(l)}</text>'
+        f'<text x="28" y="{124 + 25 * i}" font-family="{TEXTE}" font-size="18" fill="#cbd5e1">{escape(l)}</text>'
         for i, l in enumerate(description))
     taille_nom = 30 if len(nom) <= 14 else 22
-    largeur_chip = 16 + 7.4 * len(licence)
+    largeur_chip = 20 + 8.2 * len(licence)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="t">
 <title id="t">{escape(nom)} : {escape(" ".join(description))} Licence {escape(licence)}.</title>
 <defs>{DEGRADE}<clipPath id="c"><rect width="600" height="240" rx="16"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="600" height="240" fill="#0f1b2d"/><rect width="600" height="6" fill="url(#g)"/></g>
-<text x="28" y="44" font-family="{TEXTE}" font-size="14" fill="#5eead4">{escape(domaine)}</text>
+<text x="28" y="44" font-family="{TEXTE}" font-size="16" fill="#5eead4">{escape(domaine)}</text>
 <text x="28" y="84" font-family="{TITRE}" font-size="{taille_nom}" font-weight="600" fill="#f8fafc">{escape(nom)}</text>
 {lignes}
 {gros}
-<rect x="28" y="196" width="{largeur_chip:.0f}" height="26" rx="13" fill="none" stroke="#475569"/>
-<text x="{28 + largeur_chip / 2:.0f}" y="214" text-anchor="middle" font-family="{TEXTE}" font-size="13" fill="#cbd5e1">{escape(licence)}</text>
+<rect x="28" y="198" width="{largeur_chip:.0f}" height="28" rx="14" fill="none" stroke="#475569"/>
+<text x="{28 + largeur_chip / 2:.0f}" y="217" text-anchor="middle" font-family="{TEXTE}" font-size="14.5" fill="#cbd5e1">{escape(licence)}</text>
 </svg>
 """
 
