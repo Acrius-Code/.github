@@ -1,46 +1,84 @@
-# ACRIUS
+<p align="center">
+  <a href="https://www.acrius.fr"><img src="assets/banniere.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%"></a>
+</p>
 
-**Conseil en architecture des systèmes d'information et en numérique responsable.**
+<p align="center">
+  <a href="https://www.acrius.fr"><img alt="Site" src="https://img.shields.io/badge/site-acrius.fr-3b3fa5?style=flat-square"></a>
+  <a href="https://www.linkedin.com/company/acriusconsulting/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ACRIUS-0f1b2d?style=flat-square"></a>
+  <a href="mailto:contact@acrius.fr"><img alt="Contact" src="https://img.shields.io/badge/contact-contact%40acrius.fr-0d7a63?style=flat-square"></a>
+  <img alt="Label NR" src="https://img.shields.io/badge/consultant-Label%20NR-9a7bd0?style=flat-square">
+</p>
 
-ACRIUS aide les DSI et les directions générales à choisir leur architecture cible et à mesurer l'empreinte de tout leur système d'information, du mainframe au CI/CD. Guillaume Gallon a créé le cabinet en 2020. Il exerce comme architecte SI depuis plus de vingt ans et comme consultant certifié Label NR.
+**ACRIUS conseille les DSI et les directions générales sur deux sujets : l'architecture de leur système d'information et son empreinte environnementale.** Le cabinet est installé à Nice depuis 2020. Il intervient à Toulon, Marseille, Monaco, en Suisse romande, au Pays basque et partout en France.
 
-Nous publions ici en open source les outils que nous construisons pour nos missions et pour le numérique responsable. Vous pouvez les utiliser, les étudier et les améliorer.
+Sur ce compte GitHub, nous publions les outils que nous construisons pour nos missions. Vous pouvez les utiliser, les étudier et les améliorer.
 
-[Site du cabinet](https://www.acrius.fr) · [Nos engagements](https://www.acrius.fr/engagements/) · contact@acrius.fr
+## Nos métiers
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Architecture SI
+
+Décider de votre cible et tracer le chemin pour l'atteindre.
+
+- Audit de l'existant et de la dette technique
+- Architecture cible et scénarios chiffrés
+- Schéma directeur, RFI et RFP
+- ERP, Big Data, SCADA et open source
+
+[L'offre architecture](https://www.acrius.fr/conseil-architecture-it/)
+
+</td>
+<td width="50%" valign="top">
+
+### Numérique responsable
+
+Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
+
+- Cadrage des objectifs, sensibilisation et formation
+- Empreinte carbone de tout le SI, du mainframe au CI/CD
+- Audit et schéma directeur numérique responsable
+- Accompagnement vers le Label Numérique Responsable
+
+[L'offre numérique responsable](https://www.acrius.fr/numerique-responsable/)
+
+</td>
+</tr>
+</table>
 
 ## Projets open source
 
-### Pour les assistants de code IA
+### Écoconception du code avec l'IA
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [green-sql](https://github.com/gridboy/green-sql) | Audite les requêtes SQL, le PL/SQL, les index et les schémas avec 128 règles sourcées, les classe par gain réel (CPU, I/O, stockage) et les corrige sans changer le résultat. Pour Claude, Codex et Mistral Vibe. | CeCILL v2.1 |
-| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) | Apprend l'écoconception à Claude Code : règles RGESN et GR491, sobriété des tokens, audit du code écrit. | INR |
-| [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) | Les mêmes règles pour OpenAI Codex, avec des règles propres à 29 langages. | INR |
-| [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Les mêmes règles pour Mistral Vibe, en greffon Agent Plugins 1.0. | INR |
-| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Le socle commun de ces règles, pour brancher un nouvel assistant. | INR, CC BY-SA 4.0 |
+| [**green-sql**](https://github.com/gridboy/green-sql) | Audite les requêtes SQL, le PL/SQL, les index et les schémas avec 128 règles sourcées. Classe les problèmes par gain réel (CPU, I/O, stockage) et les corrige sans changer le résultat. Pour Claude, Codex et Mistral Vibe. | CeCILL v2.1 |
+| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Apprennent l'écoconception à Claude Code, Codex et Mistral Vibe : règles RGESN et GR491, sobriété des tokens, audit du code écrit. Écrits pour l'Institut du Numérique Responsable. | INR |
+| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Le socle commun de ces règles, pour brancher un nouvel assistant. | CC BY-SA 4.0 |
 
-### Pour protéger vos données
+### Maintenance industrielle
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [libroubli](https://github.com/gridboy/libroubli) | Rédige vos demandes d'effacement RGPD et CCPA pour près de 500 courtiers en données et les ouvre dans votre propre messagerie. Suit ensuite les délais légaux et prépare les relances. [Site de présentation](https://gridboy.github.io/libroubli/) | EUPL v. 1.2 |
+| [**ModernCMMS**](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Les techniciens saisissent modifications et photos sur leurs bons de travail sans réseau, et l'application les envoie au retour de la connexion. | AGPL-3.0 |
 
-### Pour piloter une démarche numérique responsable
+### Protection des données personnelles
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) | Grille d'auto-évaluation qui priorise les cibles des Objectifs du Numérique Responsable. | INR, EUPL v. 1.2 |
+| [**libroubli**](https://github.com/gridboy/libroubli) | Rédige vos demandes d'effacement RGPD et CCPA pour près de 500 courtiers en données et les ouvre dans votre propre messagerie. Suit ensuite les délais légaux et prépare les relances. [Site de présentation](https://gridboy.github.io/libroubli/) | EUPL v. 1.2 |
+
+### Pilotage d'une démarche numérique responsable
+
+| Projet | Ce qu'il fait | Licence |
+|---|---|---|
+| [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) | Grille d'auto-évaluation qui priorise les cibles des Objectifs du Numérique Responsable. Nous l'utilisons dans nos schémas directeurs. | EUPL v. 1.2 |
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Calcule le gain carbone et financier de réparer plutôt que remplacer un écran, un poste ou un smartphone. | EUPL v. 1.2 |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | Recense les MOOC et les supports de cours sur le numérique responsable. | CC0 |
 
-### Pour la maintenance industrielle
-
-| Projet | Ce qu'il fait | Licence |
-|---|---|---|
-| [ModernCMMS](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Elle ajoute les interventions sur mobile hors ligne : les techniciens saisissent modifications et photos sur leurs bons de travail sans réseau, et l'application les envoie au retour de la connexion. | AGPL-3.0 |
-
-### Pour votre poste de travail
+### Poste de travail
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
@@ -48,4 +86,12 @@ Nous publions ici en open source les outils que nous construisons pour nos missi
 
 ## Engagements
 
-ACRIUS signe les chartes Numérique Responsable et IA Responsable de l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable), dont Guillaume Gallon a piloté le groupe Architecture responsable. Il a aussi coécrit l'AFNOR SPEC 2201.
+Guillaume Gallon, fondateur d'ACRIUS, a siégé au conseil d'administration et au conseil scientifique de l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable) et y a piloté le groupe Architecture responsable. Il a coécrit l'AFNOR SPEC 2201.
+
+ACRIUS a signé les chartes Numérique Responsable et IA Responsable de l'INR, la Déclaration de Montréal pour une IA responsable, la charte Planet Tech'Care et la charte RFAR. [Le détail et les sources](https://www.acrius.fr/engagements/)
+
+## Travailler avec nous
+
+Décrivez votre contexte en quelques lignes à [contact@acrius.fr](mailto:contact@acrius.fr). Nous vous proposons un premier échange, sans engagement, pour qualifier le besoin.
+
+Pour un projet open source, ouvrez une issue sur le dépôt concerné.
