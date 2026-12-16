@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://www.acrius.fr"><img src="assets/banniere.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%"></a>
+<a href="https://www.acrius.fr">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg">
+  <img src="assets/banniere-clair.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%">
+</picture>
+</a>
 </p>
 
 <p align="center">
@@ -12,6 +17,11 @@
 **ACRIUS conseille les DSI et les directions générales sur deux sujets : l'architecture de leur système d'information et son empreinte environnementale.** Le cabinet est installé à Nice depuis 2020. Il intervient à Toulon, Marseille, Monaco, en Suisse romande, au Pays basque et partout en France.
 
 Sur ce compte GitHub, nous publions les outils que nous construisons pour nos missions. Vous pouvez les utiliser, les étudier et les améliorer.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chiffres-sombre.svg">
+  <img src="assets/chiffres-clair.svg" alt="20 ans d'architecture SI, 128 règles SQL sourcées, 498 courtiers en données, 32 cibles ONR priorisées, 18 fiches d'architecture" width="100%">
+</picture>
 
 ## Nos métiers
 
@@ -50,36 +60,26 @@ Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
 
 ## À la une
 
-Deux projets que Guillaume Gallon, fondateur d'ACRIUS, a créés pour l'Institut du Numérique Responsable. Nous les utilisons dans nos missions.
+Guillaume Gallon, fondateur d'ACRIUS, a créé ces deux projets pour l'Institut du Numérique Responsable. Nous les utilisons dans nos missions.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/GPC-ONR"><img src="assets/carte-gpc-onr.svg" alt="GPC-ONR : grille de priorisation des 32 cibles des Objectifs du Numérique Responsable. Licences EUPL-1.2 et CC BY 4.0." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/BP-AIR"><img src="assets/carte-bp-air.svg" alt="BP-AIR : 18 fiches de bonnes pratiques pour des architectures informatiques responsables. Licence CC BY-SA 4.0." width="100%"></a></td>
+</tr>
+<tr>
+<td valign="top">
 
-### [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)
-
-**Grille de Priorisation des Cibles des Objectifs du Numérique Responsable.**
-
-Parmi les 32 cibles des Objectifs du Numérique Responsable, par lesquelles commencer ? La grille croise, cible par cible, l'importance de l'enjeu pour votre organisation et votre performance actuelle, et en déduit un ordre d'intervention. Elle sert à décider en équipe : elle ne donne ni score de conformité ni label.
-
-Classeur Excel, données en JSON et CSV.
+Parmi les 32 cibles des Objectifs du Numérique Responsable, la grille croise l'importance de chaque enjeu et votre performance actuelle, et en déduit un ordre d'intervention. Classeur Excel, données en JSON et CSV.
 
 [Documentation](https://institut-du-numerique-responsable.github.io/GPC-ONR/) · [Télécharger la grille](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Template.xlsx)
 
-Licences : EUPL-1.2 (scripts), CC BY 4.0 (contenus)
-
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
-### [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR)
-
-**Bonnes pratiques pour des Architectures Informatiques Responsables.**
-
-Les fiches du groupe de travail Architecture responsable de l'INR, que Guillaume Gallon pilote : 18 fiches de bonnes pratiques, de l'écoconception des services à la souveraineté, en passant par l'IA sobre, les infrastructures et les achats responsables. Les contributeurs écrivent en Markdown dans le dépôt, et un robot publie les fiches sous forme de site.
+Les fiches du groupe Architecture responsable de l'INR, que Guillaume Gallon pilote : écoconception des services, IA sobre, infrastructures, achats responsables, souveraineté.
 
 [Lire les fiches](https://institut-du-numerique-responsable.github.io/BP-AIR/)
-
-Licence : CC BY-SA 4.0
 
 </td>
 </tr>
@@ -87,38 +87,27 @@ Licence : CC BY-SA 4.0
 
 ## Projets open source
 
-### Écoconception du code avec l'IA
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/gridboy/green-sql"><img src="assets/carte-green-sql.svg" alt="green-sql : audite SQL, PL/SQL, index et schémas avec 128 règles et corrige sans changer le résultat. Licence CeCILL-2.1." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Institut-du-Numerique-Responsable/green-claude"><img src="assets/carte-green-skills.svg" alt="green-claude, green-codex et green-vibe : écoconception pour Claude Code, Codex et Mistral Vibe. Licences Apache-2.0 et CC BY 4.0." width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/gridboy/libroubli"><img src="assets/carte-libroubli.svg" alt="libroubli : fait effacer vos données chez 498 courtiers en données, au nom du RGPD et du CCPA. Licence EUPL-1.2." width="100%"></a></td>
+<td width="50%"><a href="https://github.com/gridboy/ModernCMMS"><img src="assets/carte-moderncmms.svg" alt="ModernCMMS : GMAO auto-hébergée, bons de travail saisis sans réseau. Licence AGPL-3.0." width="100%"></a></td>
+</tr>
+</table>
+
+Les trois assistants : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe). Libroubli a son [site de présentation](https://gridboy.github.io/libroubli/). ModernCMMS dérive d'[Atlas CMMS](https://github.com/grashjs/cmms).
+
+### Aussi sur GitHub
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [**green-sql**](https://github.com/gridboy/green-sql) | Audite les requêtes SQL, le PL/SQL, les index et les schémas avec 128 règles sourcées. Classe les problèmes par gain réel (CPU, I/O, stockage) et les corrige sans changer le résultat. Pour Claude, Codex et Mistral Vibe. | CeCILL v2.1 |
-| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Apprennent l'écoconception à Claude Code, Codex et Mistral Vibe : règles RGESN et GR491, sobriété des tokens, audit du code écrit. Écrits pour l'Institut du Numérique Responsable. | Apache-2.0 (code), CC BY 4.0 (règles et documentation) |
-| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Le socle commun de ces règles, pour brancher un nouvel assistant. | CC BY-SA 4.0 |
-
-### Maintenance industrielle
-
-| Projet | Ce qu'il fait | Licence |
-|---|---|---|
-| [**ModernCMMS**](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Les techniciens saisissent modifications et photos sur leurs bons de travail sans réseau, et l'application les envoie au retour de la connexion. | AGPL-3.0 |
-
-### Protection des données personnelles
-
-| Projet | Ce qu'il fait | Licence |
-|---|---|---|
-| [**libroubli**](https://github.com/gridboy/libroubli) | Rédige vos demandes d'effacement RGPD et CCPA pour près de 500 courtiers en données et les ouvre dans votre propre messagerie. Suit ensuite les délais légaux et prépare les relances. [Site de présentation](https://gridboy.github.io/libroubli/) | EUPL v. 1.2 |
-
-### Pilotage d'une démarche numérique responsable
-
-| Projet | Ce qu'il fait | Licence |
-|---|---|---|
-| [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Calcule le gain carbone et financier de réparer plutôt que remplacer un écran, un poste ou un smartphone. | EUPL v. 1.2 |
+| [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Le socle commun des règles green-claude, green-codex et green-vibe, pour brancher un nouvel assistant. | CC BY-SA 4.0 |
+| [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Calcule le gain carbone et financier de réparer plutôt que remplacer un écran, un poste ou un smartphone. | EUPL-1.2 |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | Recense les MOOC et les supports de cours sur le numérique responsable. | CC0 |
-
-### Poste de travail
-
-| Projet | Ce qu'il fait | Licence |
-|---|---|---|
-| [purge-app](https://github.com/gridboy/purge-app) | Application Mac native et gratuite qui vide les caches et les fichiers inutiles. Elle place les fichiers dans la Corbeille : vous pouvez les récupérer. | MIT |
+| [purge-app](https://github.com/gridboy/purge-app) | Application Mac native et gratuite qui vide les caches et les fichiers inutiles, en passant par la Corbeille. | MIT |
 
 ## Engagements
 
