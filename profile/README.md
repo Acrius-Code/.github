@@ -48,6 +48,43 @@ Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
 </tr>
 </table>
 
+## À la une
+
+Deux projets que Guillaume Gallon, fondateur d'ACRIUS, a créés pour l'Institut du Numérique Responsable. Nous les utilisons dans nos missions.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)
+
+**Grille de Priorisation des Cibles des Objectifs du Numérique Responsable.**
+
+Parmi les 32 cibles des Objectifs du Numérique Responsable, par lesquelles commencer ? La grille croise, cible par cible, l'importance de l'enjeu pour votre organisation et votre performance actuelle, et en déduit un ordre d'intervention. Elle sert à décider en équipe : elle ne donne ni score de conformité ni label.
+
+Classeur Excel, données en JSON et CSV.
+
+[Documentation](https://institut-du-numerique-responsable.github.io/GPC-ONR/) · [Télécharger la grille](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR/releases/latest/download/INR_GPC_ONR_Template.xlsx)
+
+Licences : EUPL-1.2 (scripts), CC BY 4.0 (contenus)
+
+</td>
+<td width="50%" valign="top">
+
+### [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR)
+
+**Bonnes pratiques pour des Architectures Informatiques Responsables.**
+
+Les fiches du groupe de travail Architecture responsable de l'INR, que Guillaume Gallon pilote : 18 fiches de bonnes pratiques, de l'écoconception des services à la souveraineté, en passant par l'IA sobre, les infrastructures et les achats responsables. Les contributeurs écrivent en Markdown dans le dépôt, et un robot publie les fiches sous forme de site.
+
+[Lire les fiches](https://institut-du-numerique-responsable.github.io/BP-AIR/)
+
+Licence : CC BY-SA 4.0
+
+</td>
+</tr>
+</table>
+
 ## Projets open source
 
 ### Écoconception du code avec l'IA
@@ -55,7 +92,7 @@ Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
 | [**green-sql**](https://github.com/gridboy/green-sql) | Audite les requêtes SQL, le PL/SQL, les index et les schémas avec 128 règles sourcées. Classe les problèmes par gain réel (CPU, I/O, stockage) et les corrige sans changer le résultat. Pour Claude, Codex et Mistral Vibe. | CeCILL v2.1 |
-| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Apprennent l'écoconception à Claude Code, Codex et Mistral Vibe : règles RGESN et GR491, sobriété des tokens, audit du code écrit. Écrits pour l'Institut du Numérique Responsable. | INR |
+| [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) | Apprennent l'écoconception à Claude Code, Codex et Mistral Vibe : règles RGESN et GR491, sobriété des tokens, audit du code écrit. Écrits pour l'Institut du Numérique Responsable. | Apache-2.0 (code), CC BY 4.0 (règles et documentation) |
 | [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) | Le socle commun de ces règles, pour brancher un nouvel assistant. | CC BY-SA 4.0 |
 
 ### Maintenance industrielle
@@ -74,7 +111,6 @@ Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) | Grille d'auto-évaluation qui priorise les cibles des Objectifs du Numérique Responsable. Nous l'utilisons dans nos schémas directeurs. | EUPL v. 1.2 |
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Calcule le gain carbone et financier de réparer plutôt que remplacer un écran, un poste ou un smartphone. | EUPL v. 1.2 |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | Recense les MOOC et les supports de cours sur le numérique responsable. | CC0 |
 
@@ -86,7 +122,7 @@ Mesurer, réduire et faire reconnaître l'empreinte de votre SI.
 
 ## Engagements
 
-Guillaume Gallon, fondateur d'ACRIUS, a siégé au conseil d'administration et au conseil scientifique de l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable) et y a piloté le groupe Architecture responsable. Il a coécrit l'AFNOR SPEC 2201.
+Guillaume Gallon, fondateur d'ACRIUS, a siégé au conseil d'administration et au conseil scientifique de l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable) et y pilote le groupe Architecture responsable. Il a coécrit l'AFNOR SPEC 2201.
 
 ACRIUS a signé les chartes Numérique Responsable et IA Responsable de l'INR, la Déclaration de Montréal pour une IA responsable, la charte Planet Tech'Care et la charte RFAR. [Le détail et les sources](https://www.acrius.fr/engagements/)
 
