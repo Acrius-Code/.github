@@ -18,11 +18,6 @@
 
 Sur ce compte GitHub, nous publions les outils que nous construisons pour nos missions. Vous pouvez les utiliser, les étudier et les améliorer.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/chiffres-sombre.svg?v=2">
-  <img src="assets/chiffres-clair.svg?v=2" alt="20 ans d'architecture SI, 128 règles SQL sourcées, 498 courtiers en données, 32 cibles ONR priorisées, 18 fiches d'architecture" width="100%">
-</picture>
-
 ## Nos métiers
 
 <table>

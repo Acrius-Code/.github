@@ -48,34 +48,6 @@ text{{font-family:{TITRE}}}
 """
 
 
-CHIFFRES = [
-    ("20 ans", "d'architecture SI"),
-    ("128", "règles SQL sourcées"),
-    ("498", "courtiers en données"),
-    ("32", "cibles ONR priorisées"),
-    ("18", "fiches d'architecture"),
-]
-
-
-def chiffres(theme: str) -> str:
-    c = THEMES[theme]
-    largeur, pas = 1280, 256
-    blocs = []
-    for i, (valeur, legende) in enumerate(CHIFFRES):
-        x = pas * i + pas // 2
-        sep = f'<rect x="{pas * i}" y="34" width="1" height="72" fill="{c["point"]}"/>' if i else ""
-        blocs.append(
-            f'{sep}<text x="{x}" y="78" text-anchor="middle" font-family="{TITRE}" font-size="40" font-weight="600" fill="url(#g)">{escape(valeur)}</text>'
-            f'<text x="{x}" y="108" text-anchor="middle" font-family="{TEXTE}" font-size="16" fill="{c["doux"]}">{escape(legende)}</text>')
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {largeur} 140" role="img" aria-labelledby="t">
-<title id="t">{escape(", ".join(f"{v} {l}" for v, l in CHIFFRES))}</title>
-<defs>{DEGRADE}</defs>
-<rect width="{largeur}" height="140" rx="16" fill="{c['fond']}"/>
-{"".join(blocs)}
-</svg>
-"""
-
-
 # (fichier, domaine, nom, lignes de description, chiffre, légende du chiffre, licence)
 CARTES = [
     ("gpc-onr", "Pilotage numérique responsable", "GPC-ONR",
@@ -125,7 +97,6 @@ def carte(domaine: str, nom: str, description: list[str], chiffre: str, legende:
 def main() -> None:
     for theme in THEMES:
         (ICI / f"banniere-{theme}.svg").write_text(banniere(theme), encoding="utf-8")
-        (ICI / f"chiffres-{theme}.svg").write_text(chiffres(theme), encoding="utf-8")
     for fichier, *champs in CARTES:
         (ICI / f"carte-{fichier}.svg").write_text(carte(*champs), encoding="utf-8")
 
