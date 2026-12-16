@@ -40,12 +40,6 @@ Nous publions ici en open source les outils que nous construisons pour nos missi
 |---|---|---|
 | [purge-app](https://github.com/gridboy/purge-app) | Application Mac native et gratuite qui vide les caches et les fichiers inutiles. Elle place les fichiers dans la Corbeille : vous pouvez les récupérer. | MIT |
 
-### Le site du cabinet
-
-| Projet | Ce qu'il fait |
-|---|---|
-| [site](https://github.com/Acrius-Code/site) | Le site acrius.fr : 9 pages statiques de 5 à 17 Ko, sans JavaScript, sans cookie, sans traceur ni police externe. |
-
 ## Engagements
 
 ACRIUS signe les chartes Numérique Responsable et IA Responsable de l'[Institut du Numérique Responsable](https://github.com/Institut-du-Numerique-Responsable), dont Guillaume Gallon a piloté le groupe Architecture responsable. Il a aussi coécrit l'AFNOR SPEC 2201.
