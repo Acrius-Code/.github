@@ -38,7 +38,7 @@ Nous publions ici en open source les outils que nous construisons pour nos missi
 
 | Projet | Ce qu'il fait | Licence |
 |---|---|---|
-| [ModernCMMS](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Elle ajoute les interventions sur mobile hors ligne : les techniciens consultent et clôturent leurs bons de travail sans réseau, puis l'application synchronise au retour de la connexion. | AGPL-3.0 |
+| [ModernCMMS](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Elle ajoute les interventions sur mobile hors ligne : les techniciens saisissent modifications et photos sur leurs bons de travail sans réseau, et l'application les envoie au retour de la connexion. | AGPL-3.0 |
 
 ### Pour votre poste de travail
 
