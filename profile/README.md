@@ -34,6 +34,12 @@ Nous publions ici en open source les outils que nous construisons pour nos missi
 | [simulateur-reparer-remplacer](https://github.com/gridboy/simulateur-reparer-remplacer) | Calcule le gain carbone et financier de réparer plutôt que remplacer un écran, un poste ou un smartphone. | EUPL v. 1.2 |
 | [MOOC-Numerique-Responsable](https://github.com/gridboy/MOOC-Numerique-Responsable) | Recense les MOOC et les supports de cours sur le numérique responsable. | CC0 |
 
+### Pour la maintenance industrielle
+
+| Projet | Ce qu'il fait | Licence |
+|---|---|---|
+| [ModernCMMS](https://github.com/gridboy/ModernCMMS) | GMAO auto-hébergée, dérivée d'[Atlas CMMS](https://github.com/grashjs/cmms). Elle ajoute les interventions sur mobile hors ligne : les techniciens consultent et clôturent leurs bons de travail sans réseau, puis l'application synchronise au retour de la connexion. | AGPL-3.0 |
+
 ### Pour votre poste de travail
 
 | Projet | Ce qu'il fait | Licence |
