@@ -1,8 +1,8 @@
 <p align="center">
 <a href="https://www.acrius.fr">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/entete-sombre.svg">
-  <img src="assets/entete-clair.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entete2-sombre.svg">
+  <img src="assets/entete2-clair.svg" alt="ACRIUS : architecture SI et numérique responsable, depuis Nice" width="100%">
 </picture>
 </a>
 </p>

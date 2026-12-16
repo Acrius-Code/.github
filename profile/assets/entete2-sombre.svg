@@ -2,7 +2,7 @@
 <title id="t">ACRIUS : architecture SI et numérique responsable, depuis Nice</title>
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e08aa3"/><stop offset="1" stop-color="#9a7bd0"/></linearGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#2a3a58"/></pattern></defs>
 <style>
-.s{transform-origin:270px 0;animation:trait 1s cubic-bezier(.6,0,.2,1) .3s backwards}
+.s{transform-origin:294px 0;animation:trait 1s cubic-bezier(.6,0,.2,1) .3s backwards}
 @keyframes trait{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.s{animation:none}}
 text{font-family:Avenir Next,Avenir,Century Gothic,Futura,Segoe UI,system-ui,sans-serif}
@@ -10,10 +10,10 @@ text{font-family:Avenir Next,Avenir,Century Gothic,Futura,Segoe UI,system-ui,san
 </style>
 <rect width="1280" height="320" fill="#0f1b2d"/>
 <rect x="900" width="380" height="320" fill="url(#p)"/>
-<path d="M120 236 172 84l52 152" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="268" y="160" fill="#f8fafc" font-size="72" font-weight="600" letter-spacing="10">ACRIUS</text>
-<text x="270" y="212" fill="#cbd5e1" font-size="22">Architecture SI et numérique responsable, depuis Nice</text>
-<rect class="s" x="270" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
+<path d="M110 236 177.5 84l67.5 152" fill="none" stroke="url(#g)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292" y="160" fill="#f8fafc" font-size="72" font-weight="600" letter-spacing="10">ACRIUS</text>
+<text x="294" y="212" fill="#cbd5e1" font-size="22">Architecture SI et numérique responsable, depuis Nice</text>
+<rect class="s" x="294" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
 <text x="950" y="104" class="m">Schéma directeur SI</text><text x="950" y="144" class="m">Empreinte carbone du SI</text><text x="950" y="184" class="m">Audit et Label NR</text>
 <text x="950" y="224" class="m" style="fill:#5eead4">Outils open source</text>
 </svg>

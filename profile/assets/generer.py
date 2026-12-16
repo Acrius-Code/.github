@@ -30,7 +30,7 @@ def banniere(theme: str) -> str:
 <title id="t">ACRIUS : architecture SI et numérique responsable, depuis Nice</title>
 <defs>{DEGRADE}<pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="{c['point']}"/></pattern></defs>
 <style>
-.s{{transform-origin:270px 0;animation:trait 1s cubic-bezier(.6,0,.2,1) .3s backwards}}
+.s{{transform-origin:294px 0;animation:trait 1s cubic-bezier(.6,0,.2,1) .3s backwards}}
 @keyframes trait{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
 @media (prefers-reduced-motion:reduce){{.s{{animation:none}}}}
 text{{font-family:{TITRE}}}
@@ -38,10 +38,10 @@ text{{font-family:{TITRE}}}
 </style>
 <rect width="1280" height="320" fill="{c['fond']}"/>
 <rect x="900" width="380" height="320" fill="url(#p)"/>
-<path d="M120 236 172 84l52 152" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="268" y="160" fill="{c['texte']}" font-size="72" font-weight="600" letter-spacing="10">ACRIUS</text>
-<text x="270" y="212" fill="{c['doux']}" font-size="22">Architecture SI et numérique responsable, depuis Nice</text>
-<rect class="s" x="270" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
+<path d="M110 236 177.5 84l67.5 152" fill="none" stroke="url(#g)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292" y="160" fill="{c['texte']}" font-size="72" font-weight="600" letter-spacing="10">ACRIUS</text>
+<text x="294" y="212" fill="{c['doux']}" font-size="22">Architecture SI et numérique responsable, depuis Nice</text>
+<rect class="s" x="294" y="238" width="120" height="4" rx="2" fill="url(#g)"/>
 {lignes}
 <text x="950" y="224" class="m" style="fill:{c['vert']}">Outils open source</text>
 </svg>
@@ -96,7 +96,7 @@ def carte(domaine: str, nom: str, description: list[str], chiffre: str, legende:
 
 def main() -> None:
     for theme in THEMES:
-        (ICI / f"entete-{theme}.svg").write_text(banniere(theme), encoding="utf-8")
+        (ICI / f"entete2-{theme}.svg").write_text(banniere(theme), encoding="utf-8")
     for fichier, *champs in CARTES:
         (ICI / f"carte-{fichier}.svg").write_text(carte(*champs), encoding="utf-8")
 
