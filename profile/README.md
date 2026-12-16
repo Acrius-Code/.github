@@ -1,6 +1,6 @@
 # ACRIUS
 
-**Conseil en architecture des systèmes d'information et en numérique responsable, depuis Nice.**
+**Conseil en architecture des systèmes d'information et en numérique responsable.**
 
 ACRIUS aide les DSI et les directions générales à choisir leur architecture cible et à mesurer l'empreinte de tout leur système d'information, du mainframe au CI/CD. Guillaume Gallon a créé le cabinet en 2020. Il exerce comme architecte SI depuis plus de vingt ans et comme consultant certifié Label NR.
 
